@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Contenu de Persons (Exo 1)</title>
+</head>
+<body>
+    <!-- Titre de la page data.html (voir slide 6) -->
+    <h1>Contenu de Persons (Exo 1)</h1>
+
+    <!-- Tableau des données de PERSONS (voir slide 6) -->
+    <table border=1>
+        <tr>
+            <th>No</th>
+            <th>Nom</th>
+            <th>Prenom</th>
+            <th>Points</th>
+        </tr>
+        <!-- Boucle Jinja sur la liste data (voir slide 6) -->
+        {% for person in data %}
+        <tr>
+            <td>{{person["id"]}}</td>
+            <td>{{person["nom"]}}</td>
+            <td>{{person["prenom"]}}</td>
+            <td>{{person["points"]}}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

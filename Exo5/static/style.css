@@ -1,0 +1,34 @@
+/* style.css : base reconstituée du TP4 (voir TP4, reconstitué) */
+body { font-family: Arial, Helvetica, sans-serif; font-size: 13px; margin: 20px; }
+
+/* L'attribut hidden doit toujours cacher l'élément */
+[hidden] { display: none !important; }
+
+.form_group { display: inline-block; margin-right: 10px; }
+.form_label { font-weight: bold; }
+.form_field { height: 24px; }
+
+.btn-add { background-color: green; height: 32px; cursor: pointer; border: 0px; color: white; font-weight: bold; }
+
+/* Règle CSS du bouton Actualiser (voir slide 47) */
+.btn-actualiser{
+    background-color:black;
+    height:32px;
+    cursor:pointer;
+    border:0px;
+    color:white;
+    font-weight: bold;
+}
+
+.btn-del { background-color: red; height: 32px; cursor: pointer; border: 0px; color: white; font-weight: bold; }
+.btn-console { background-color: darkgoldenrod; height: 32px; cursor: pointer; border: 0px; color: white; font-weight: bold; }
+
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th { background-color: #0077b6; color: white; height: 32px; }
+td { height: 28px; border-bottom: 1px solid #ddd; }
+.col_number { text-align: center; width: 8%; }
+.col_text { text-align: left; width: 30%; }
+
+#container_summary { display: flex; justify-content: space-between; background-color: #eee; padding: 0 10px; }
+#container_btn { text-align: right; margin-top: 10px; }
+.col_chkbox { text-align: center; width: 8%; }
